@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <modules source="theWordLabs Repository" baseurl="https://raw.githubusercontent.com/theWordBooks/theWordBooks_unofficial_repository/main/">	
-	<module identifier="theword-sp" type="Core" abbr="theWord7" title="theWord Sneak Peek" author="Stergiou, Costas; Koehn, Jonathan; Terra, Rubio" lang="eng" url="core/theword-sneak-peek.twzip" descrurl="core/theword-sneak-peek.htm" vermajor="1624" verminor="733" verdate="2026-12-04" requires_version="6.0.1.1534" cur="$" dlsizekb="34715"/>
-	<module identifier="theword-sp64" type="Core" abbr="theWord7" title="theWord64 Sneak Peek" author="Stergiou, Costas; Koehn, Jonathan; Terra, Rubio" lang="eng" url="core/theword.64-sneak-peek.twzip" descrurl="core/theword-sneak-peek.htm" vermajor="1624" verminor="733" verdate="2026-12-04" requires_version="6.0.1.1534" cur="$" dlsizekb="36788"/>
+	<module identifier="theword-sp" type="Core" abbr="theWord7" title="theWord Sneak Peek" author="Stergiou, Costas; Koehn, Jonathan; Terra, Rubio" lang="eng" url="core/theword-sneak-peek.twzip" descrurl="core/theword-sneak-peek.htm" vermajor="1624" verminor="734" verdate="2026-12-05" requires_version="6.0.1.1534" cur="$" dlsizekb="34749"/>
+	<module identifier="theword-sp64" type="Core" abbr="theWord7" title="theWord64 Sneak Peek" author="Stergiou, Costas; Koehn, Jonathan; Terra, Rubio" lang="eng" url="core/theword.64-sneak-peek.twzip" descrurl="core/theword-sneak-peek.htm" vermajor="1624" verminor="734" verdate="2026-12-05" requires_version="6.0.1.1534" cur="$" dlsizekb="36830"/>
 	
 	
 	
